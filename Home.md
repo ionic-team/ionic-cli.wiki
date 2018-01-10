@@ -1,1 +1,1 @@
-Welcome to the ionic-cli wiki!
+Nothing to see here.
