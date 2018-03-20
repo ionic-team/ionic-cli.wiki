@@ -1,1 +1,1 @@
-Nothing to see here.
+Please see the documentation website: https://ionicframework.com/docs/cli
