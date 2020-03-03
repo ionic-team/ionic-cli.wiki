@@ -46,7 +46,9 @@ ng generate application --minimal --prefix=app --routing --style=css app
 ng add @ionic/angular --project=app
 ```
 
-Finally, initialize the Ionic app with the Ionic CLI, marking it as the default project (and making sure the value for `--project-id` is the project key in `angular.json`):
+Finally, initialize the Ionic app with the Ionic CLI, marking it as the default project:
+
+> **Note**: Make sure the value of `--project-id` is the project key in `angular.json`. The Ionic CLI will use it to run the correct Angular CLI Architect command.
 
 ```shell
 cd app/
