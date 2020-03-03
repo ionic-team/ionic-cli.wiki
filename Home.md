@@ -1,1 +1,3 @@
-Please see the documentation website: https://ionicframework.com/docs/cli
+This wiki is for random guides, mostly on advanced topics.
+
+If you're looking for the CLI documentation, please see the [docs website](https://ionicframework.com/docs/cli).
