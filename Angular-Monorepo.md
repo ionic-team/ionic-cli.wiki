@@ -46,9 +46,11 @@ ng generate application --minimal --prefix=app --routing --style=css app
 ng add @ionic/angular --project=app
 ```
 
-Finally, initialize the Ionic app with the Ionic CLI:
+Finally, initialize the Ionic app with the Ionic CLI, marking it as the default project (and making sure the value for `--project-id` is the project key in `angular.json`):
 
 ```shell
 cd app/
-ionic init app --type=angular
+ionic init app --type=angular --default --project-id=app
 ```
+
+To test, run `ionic serve` in the root of your monorepo.
