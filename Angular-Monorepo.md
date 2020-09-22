@@ -56,3 +56,9 @@ ionic init app --type=angular --default --project-id=app
 ```
 
 To test, run `ionic serve` in the root of your monorepo.
+
+### Troubleshooting
+
+> Schematic "page" not found in collection "@schematics/angular".
+
+You'll need to set `defaultCollection` to the `@ionic/angular-toolkit` package. See [this comment](https://github.com/ionic-team/ionic-cli/issues/4093#issuecomment-696624038).
