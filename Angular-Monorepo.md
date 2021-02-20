@@ -36,13 +36,13 @@ ionic init --multi-app
 Generate the web app:
 
 ```shell
-ng generate application --minimal --prefix=web --routing --style=css web
+ng generate application --prefix=web --routing --style=css web
 ```
 
 Generate an app and add Ionic to it:
 
 ```shell
-ng generate application --minimal --prefix=app --routing --style=css app
+ng generate application --prefix=app --routing --style=css app
 ng add @ionic/angular --project=app
 ```
 
